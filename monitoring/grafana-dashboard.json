@@ -1,0 +1,17 @@
+
+{
+  "annotations": {"list": []},
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Prometheus TSDB Head Chunks",
+      "targets": [
+        {"expr": "prometheus_tsdb_head_chunks", "legendFormat": "chunks"}
+      ],
+      "gridPos": {"h": 8, "w": 24, "x": 0, "y": 0}
+    }
+  ],
+  "schemaVersion": 27,
+  "version": 1,
+  "title": "Basic Monitoring"
+}
